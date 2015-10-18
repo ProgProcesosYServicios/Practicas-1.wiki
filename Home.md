@@ -4,7 +4,7 @@ En esta primera práctica, sin embargo, vamos a utilizarlo para analizarlo como 
 * Lanza Eclipse.
 * Utilizando las herramientas del sistema, mira cuántas hebras tiene lanzadas.
 **  En GNU/Linux, usa ps -eO nlwp1
-**  En Windows, lanza el administrador de tareas, y en Detalles activa la columna “Threads”
+**  En [Windows](http://superuser.com/questions/347250/how-can-you-get-thread-count-of-running-process-in-windows-7), lanza el administrador de tareas, y en Detalles activa la columna “Threads”
 * Observa que el número de hebras lanzadas es significativo.
 En GNU/Linux, podemos ver el estado de cada hebra (si se esta o no ejecutando) usando:
 $ ps aux -L
