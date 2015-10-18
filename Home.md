@@ -85,12 +85,12 @@ Había más hebras con nombres menos signiñcativos. Para saber si eran hebras i
 de modo que estaremos seguros de que el programa tendrá una única hebra “de usuario” (escrito por el programador de Java).
 
 * Crea un proyecto nuevo en Eclipse y llámalo Bucle1nfinito. Crea una clase Bucle1nfinito con el siguiente código:
-
+```
 package libro . azul;
 public class Bucle1nfinito
     public static void main(String [] args)
          while (true);
     }
 }
-
+```
 * Ejecútalo desde una consola:
