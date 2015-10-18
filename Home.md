@@ -62,9 +62,7 @@ ha subido, justo en el instante en el que comenzamos la monitorización desde jC
 
 * Cierra jConsole. En VisualVM observa que el número de hebras no baja, al menos inmediatamente. Si eres paciente, veras que finalmente las hebras adicionales desaparecen.
 
-* jConsole tampoco muestra todas las hebras. 
-    Ejecuta: jstack <pid> 
-    sustituyendo pid por el identiñcador del proceso de Eclipse. Puedes verlo en VisualVM, conseguirlo con ps 0) más cómodo, con jps -1.
+* jConsole tampoco muestra todas las hebras.     Ejecuta: jstack <pid>      sustituyendo pid por el identiñcador del proceso de Eclipse. Puedes verlo en VisualVM, conseguirlo con ps 0) más cómodo, con jps -1.
 
 * Para cada hebra, nos muestra información adicional, como la pila de llamadas actual. Cuenta el número de hebras y comprueba que hay hebras adicionales.
 
@@ -81,7 +79,7 @@ de modo que estaremos seguros de que el programa tendrá una única hebra “de 
 
 * Crea un proyecto nuevo en Eclipse y llámalo Bucle1nfinito. Crea una clase Bucle1nfinito con el siguiente código:
 ```
-package libro . azul;
+package libro.azul;
 public class Bucle1nfinito
     public static void main(String [] args)
          while (true);
