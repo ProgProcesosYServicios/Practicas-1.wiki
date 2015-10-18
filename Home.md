@@ -45,5 +45,52 @@ En que estado estan las hebras de Eclipse?
 En la práctica 1.1 hemos visto que la ejecución de Eclipse hace uso de multitud de hebras; las hemos detectado gracias a las herramientas del sistema Operativo.
 La JVM de Sun/Oracle, soporta herramientas de monitorización y auditoría externa para analizar su funcionamiento. Vamos a utilizarlas para ver esas hebras.
 
-* Con Eclipse aún lanzado, ejecuta VisualVM (jvisualvm en Linux).
-* En el lado izquierdo de la ventana veras los "procesos Java" lanzados localmente. También podríamos concertanos a máquinas remotas.
+* Con Eclipse aún lanzado, ejecuta VisualVM (en la carpeta bin del jdk jvisualvm).
+* En el lado izquierdo de la ventana veras los "procesos Java" lanzados localmente. También podríamos conertanos a máquinas remotas y analizar los procesos Java que tenga lanzados que admitan monitorización remota.
+* Verás dos procesos: eclipse, y el propio VisualVM. Haz doble clic sobre el de Eclipse, y selecciona la pestaña Threads 
+
+![VisualVM](https://dl.dropboxusercontent.com/u/14097447/Capturas/Java%20VisualVM.PNG)
+
+* VisualVM nos muestra información interesante sobre las hebras, incluyendo su nombre (Java).
+* Observa los posibles estados de las hebras: running, sleeping, wait, monitor. Las iremos viendo cuando llegue el momento.
+* Compara el número de hebras mostradas por VisualVM y por el sistema. Verás que no es igual.
+* Vamos a utilizar una herramienta de monitorización distinta para versi nos muestra todas las hebras. Sin cerrar VisualVM, lanza jconsole. Como antes, selecciona el proceso asociado a Eclipse, y ve a la pestaña
+Threads. De nuevo, el número total no es el mismo, aunque parece ser mayor que en VisualVM.
+
+* Vuelve a VisualVM y mira el número de hebras. Verás que ha crecido y que coincide con el indicado por jConsole. Ve a la pestaña Monitor para ver el número de hebras en una gráfica temporal. Fíjate que el número
+ha subido, justo en el instante en el que comenzamos la monitorización desde jConsole.
+
+* Cierra jConsole. En VisualVM observa que el número de hebras no baja, al menos inmediatamente. Si eres paciente, veras que finalmente las hebras adicionales desaparecen.
+
+* jConsole tampoco muestra todas las hebras.
+
+ Ejecuta:
+
+jstack <pid> 
+
+sustituyendo pid por el identiñcador del proceso de Eclipse. Puedes verlo en VisualVM, conseguirlo con ps 0) más cómodo, con jps -1.
+
+* Para cada hebra, nos muestra información adicional, como la pila de llamadas actual. Cuenta el número de hebras y comprueba que hay hebras adicionales.
+
+* Cierra la monitorización desde VisualVM.
+
+
+# Práctica 1.3: Hebras de un programa sin hebras
+
+Gracias a los nombres de las hebras (Java) podemos intuir que la JVM crea hebras de gestión para su uso interno, independientemente del programa que esté ejecutando. Si analizaste las salidas de VisualVM, jConsole y
+jstack, habrás notado al menos las hebras JMX Connection y RMO TCP Connection que se crean para atender las consultas externas de auditoría y monitorización) así como G C Task Thread (recolector de basura) y Cn
+CompilerThread del compilador JIT.
+
+Había más hebras con nombres menos signiñcativos. Para saber si eran hebras internas de la JVM o hebras lanzadas por el propio Eclipse, vamos a hacer nuestro primer programa sencillo. Tendrá únicamente un bucle infinito)
+de modo que estaremos seguros de que el programa tendrá una única hebra “de usuario” (escrito por el programador de Java).
+
+* Crea un proyecto nuevo en Eclipse y llámalo Bucle1nfinito. Crea una clase Bucle1nfinito con el siguiente código:
+
+package libro . azul;
+public class Bucle1nfinito
+    public static void main(String [] args)
+         while (true);
+    }
+}
+
+* Ejecútalo desde una consola:
