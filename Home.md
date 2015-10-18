@@ -9,4 +9,25 @@ En esta primera práctica, sin embargo, vamos a utilizarlo para analizarlo como 
 En GNU/Linux, podemos ver el estado de cada hebra (si se esta o no ejecutando) usando:
 $ ps aux -L
 
+* ax: muestra los procesos de todos los usuarios, incluso los que no estén
+asociados a ningún terminal.
 
+* u: muestra columnas adicionales, como el usuario al que pertenece el
+proceso, tiempo de ejecución, etcétera.
+* -L: muestra las hebras de manera independiente.
+
+En la columna STAT puedes ver el estado de cada hebra. Algunas de las letras que pueden aparecer para indicar el estado son:
+
+* D: uninterruptible sleep (normalmente por E / S)
+* R: en ejecución, o preparado a la espera de procesador.
+* S: interruptible sleep (esperando a que ocurra algún evento).
+* Z: zombie.
+
+También pueden aparecer otras con información extra:
+
+* s: lider de sesión.
+* l: multihebra.
+* +:proceso en primer plano (en su terminal).
+* <:proceso con prioridad alta.
+* N: proceso con prioridad baja.
+* L: proceso con páginas bloqueadas en memoria.
