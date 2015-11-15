@@ -32,4 +32,4 @@ java -cp . libro.azul.Bucle1nfinito
 
 * Usa jstack para ver las hebras, y cuéntalas.
 
-*Dado que jst ack nos muestra la pila de llamadas, ¿encuentras la hebra que ejecuta nuestro bucle inñnito? ¿Cómo se llama? Todas las demás son hebras de gestión internas de la JVM.
+* Dado que jst ack nos muestra la pila de llamadas, ¿encuentras la hebra que ejecuta nuestro bucle inñnito? ¿Cómo se llama? Todas las demás son hebras de gestión internas de la JVM.
