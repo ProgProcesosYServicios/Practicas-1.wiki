@@ -15,3 +15,7 @@
 * [Práctica 1.7: Saturación de hebras: buscando los límites](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.7)
 
 * [Práctica 1.8: Haciendo dormir a una hebra: sleep](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.8)
+
+* [Práctica 1.9: Relanzando una hebra. Thread.State](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.9)
+
+* [Práctica 1.10: Esperando a una hebra: join](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.10)
