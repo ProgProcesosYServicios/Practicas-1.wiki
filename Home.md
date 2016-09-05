@@ -10,4 +10,4 @@
 
 * [Práctica 1.5: Ejecución paralela](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.5)
 
-* [Práctica 1.6: Estado de las hebras: hebras verdes vs. hebras nativas](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.6
+* [Práctica 1.6: Estado de las hebras: hebras verdes vs. hebras nativas](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.6)
