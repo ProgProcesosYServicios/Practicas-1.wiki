@@ -1,12 +1,13 @@
 # Práctica 1.5: Ejecución paralela
 
 1.- Ejecuta de nuevo el programa de la práctica 1.4, esta vez usando time para ver el tiempo de ejecución. Tras un instante, pulsa Ctrl-C para pararlo:
-``
+```
 $ time java libro.azul.PrimeraHebra
 ^C
 real om2.281s
 user om4.4688
-sys omo . 0208``
+sys omo . 0208
+```
 
 
 2.- Qué conclusión se puede sacar?
