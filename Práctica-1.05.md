@@ -38,6 +38,8 @@ Tiene sentido este resultado?
 
 4.-  Lanza de nuevo el programa limitando a un único núcleo la ejecución. Utiliza VisualVM para monitorizar las hebras y mira su estado. ¿Hay algo que te llame la atención?
 
-> Con ps -eO nlwp vemos que sigue habiendo 15 hebras, con ps aux -L vemos que hay dos hebras con el 50% del tiempo de utilización.  En VisualVM vemos las dos en estado Running. 
+> Con ps -eO nlwp vemos que sigue habiendo 15 hebras.  En VisualVM vemos las dos en estado Running. 
 
 5.- Utiliza `ps aux -L `para ver el porcentaje de consumo de CPU de las hebras. ¿Sacas alguna conclusión?
+
+> Vemos que hay dos hebras con el 50% del tiempo de utilización, ya que hemos marcado que solo pueden utilizar un procesador y se reparten el tiempo de utilización de la CPU
