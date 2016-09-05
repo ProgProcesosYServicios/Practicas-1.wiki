@@ -12,6 +12,8 @@ sys omo . 0208
 
 2.- Qué conclusión se puede sacar?
 
+Hay dos cpus, por eso el tiempo real ha sido la mitad.
+
 3.-  Podemos restringir el uso de procesadores (0 cores):
 
 * En Linux:
