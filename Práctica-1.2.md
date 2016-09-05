@@ -1,4 +1,4 @@
-# Practica 1.2: Las hebras desde dentro de la JVIVI
+# Practica 1.2: Las hebras desde dentro de la JVM
 
 En la práctica 1.1 hemos visto que la ejecución de Eclipse hace uso de multitud de hebras; las hemos detectado gracias a las herramientas del sistema Operativo.
 La JVM de Sun/Oracle, soporta herramientas de monitorización y auditoría externa para analizar su funcionamiento. Vamos a utilizarlas para ver esas hebras.
