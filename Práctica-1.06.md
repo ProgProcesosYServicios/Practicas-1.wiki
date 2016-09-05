@@ -56,17 +56,25 @@ public class LecturaTeclado {
 
 3.- Usa `ps -eO nlwp` y comprueba que el número de hebras lanzadas es el mismo que en la práctica 1.4, lo que indica que tenemos la segunda hebra funcionando.
 
+> 15, 13 más 2
+
 4.- Usa `ps aux -L` para ver el estado de las hebras. ¿Cuántas hay en ejecución (estado **R**)? ¿Por qué?
+
+> Sólo hay una. Por que el main no se ejecuta hasta que el usuario introduzca algo por teclado. 
 
 5.- Escribe cualquier cosa en la aplicación para salir de la lectura y vuelve a mirar el estado de las hebras. ¿Es razonable lo que ves?
 
+> Una vez introducido algo, ya se ven dos hilos en ejecución, es decir, el main ya se ejecuta.
+
 6.- Detén la ejecución del programa) y lánzalo de nuevo. Utiliza jps y jstack para ver el estado de las hebras de usuario (**main** y **Thread-O**). Haz lo mismo con VisualVM o jConsole.
+
+> En VisualVM y jConsole se ve la hebra de main como running, aunque está esperando a que el usuario introduzca una línea. Desde el punto del sistema operativo, solo hay una hebra, pero para la máquina virtual hay dos
 
 7.- Verás que ambas hebras están en **RUNNABLE** (j stack) o **RUNNING** (VisualVM). ¿Qué explicación le das?
 
 8.- Introduce cualquier cosa en la aplicación para terminar la lectura) y vuelve a mirar el estado de las hebras. ¿Ha cambiado?
 
-Aunque a nivel del sistema Operativo durante la lectura de teclado la hebra esté suspendida, en lo que respecta a la J VM la hebra esta en ejecución. Esto es debido a que la máquina virtual no ha detenido la hebra; si la hebra
+Aunque a nivel del sistema Operativo durante la lectura de teclado la hebra esté suspendida, en lo que respecta a la JVM la hebra esta en ejecución. Esto es debido a que la máquina virtual no ha detenido la hebra; si la hebra
 está parada es porque el sistema operativo la ha suspendido al invocarle para solicitarle algún servicio. Pero la JVM no se preocupa de esos detalles y en lo que a ella respecta la hebra está en ejecución. Por tanto los estados de la
 hebra a nivel del sistema operativo no tienen una relación uno a uno con los estados a nivel de la máquina virtual.
 
