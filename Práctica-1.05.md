@@ -2,11 +2,11 @@
 
 1.- Ejecuta de nuevo el programa de la práctica 1.4, esta vez usando time para ver el tiempo de ejecución. Tras un instante, pulsa Ctrl-C para pararlo:
 ```
-$ time java libro.azul.PrimeraHebra
+$ time java p5.PrimeraHebra
 ^C
-real om2.281s
-user om4.4688
-sys omo . 0208
+real 0m2.281s
+user 0m4.468s
+sys 0m0.0208s
 ```
 
 
@@ -25,7 +25,7 @@ donde <máscara> es una máscara de bits donde el bit 0 (menos significativo) ha
 
 Ejecuta de nuevo el comando anterior usando taskset:
 ```
-$ time taskset 0x01 java libro.azul.PrimeraHebra
+$ time taskset 0x01 java p5.PrimeraHebra
 ^C
 real 0m2.196s
 user 0m2.124s
