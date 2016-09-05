@@ -19,7 +19,7 @@ public class BucleInfinito
 ```
 * Ejecútalo desde una consola:
 ```
-java -cp . libro.azul.Bucle1nfinito
+java -cp . libro.azul.BucleInfinito
 ```
 * Usando ``` ps -eo nlwp ``` mira el número de hebras.
 
