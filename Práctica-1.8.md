@@ -59,3 +59,13 @@ public class Sleep {
 } // Sleep
 
 ```
+
+3.- Usa `ps aux -L` para ver el estado de las hebras. ¿Eres capaz de identificar la nueva hebra que alterna entre sleep y la espera activa?
+
+4.- Usa _VisualVM_ para ver el estado de la hebra desde el punto de vista de la JVM. ¿Cambia de estado?
+
+5.- Usa _jstack_ para hacer lo mismo.
+
+Habrás comprobado que cuando se llama a sleep, la hebra es suspendida a nivel del sistema Operativo, pero también cambia de estado a nivel de la JVM, algo que no ocurría al leer de teclado. En este caso, la J VM está z'n-
+teresada en saber que la hebra está “durmiendo”, por lo que cambia su estado internamente antes de pedir al sistema operativo que la suspenda. La gestión del sleep la realiza por tanto la JVM directamente. Esto tiene relación con
+la excepción InterruptedException que analizaremos más adelante.
