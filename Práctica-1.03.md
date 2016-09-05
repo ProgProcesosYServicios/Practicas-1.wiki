@@ -35,4 +35,4 @@ java -cp . libro.azul.BucleInfinito
 
 * Dado que jstack nos muestra la pila de llamadas, ¿encuentras la hebra que ejecuta nuestro bucle infiito? ¿Cómo se llama? Todas las demás son hebras de gestión internas de la JVM.
 
-Sí, main
+> Sí, main
