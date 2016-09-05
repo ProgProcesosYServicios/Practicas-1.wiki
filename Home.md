@@ -13,3 +13,5 @@
 * [Práctica 1.6: Estado de las hebras: hebras verdes vs. hebras nativas](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.6)
 
 * [Práctica 1.7: Saturación de hebras: buscando los límites](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.7)
+
+* [Práctica 1.8: Haciendo dormir a una hebra: sleep](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.8)
