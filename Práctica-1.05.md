@@ -24,14 +24,17 @@ Hay dos cpus, por eso el tiempo real ha sido la mitad.
 donde <máscara> es una máscara de bits donde el bit 0 (menos significativo) hace referencia al primer procesador) el bit 1 al segundo, etcétera. Por ejemplo, la máscara 0x01 indica que queremos usar únicamente el primer procesador) mientras que 0x09 que queremos usar el primero y el cuarto.
 
 Ejecuta de nuevo el comando anterior usando taskset:
-``
-$ time taskset oxo1 java libro.azul.PrimeraHebra
-“C
+```
+$ time taskset 0x01 java libro.azul.PrimeraHebra
+^C
 real 0m2.196s
 user 0m2.124s
 sys 0m0.608s
-``
+```
+
 Tiene sentido este resultado?
+
+Sí, ahora como solo utiliza un procesador, el tiempo real es igual al del usuario.
 
 4.-  Lanza de nuevo el programa limitando a un único núcleo la ejecución. Utiliza VisualVM para monitorizar las hebras y mira su estado. ¿Hay algo que te llame la atención?
 
