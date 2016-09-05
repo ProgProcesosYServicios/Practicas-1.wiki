@@ -21,7 +21,7 @@ public class BucleInfinito
 ```
 java -cp . libro.azul.BucleInfinito
 ```
-* Usando ``` ps -eo nlwp ``` mira el número de hebras.
+* Usando ``` ps -eO nlwp ``` mira el número de hebras.
 
 * Comienza a monitorizar el programa desde VisualVM. Mira el número de hebras y comprueba que el número es mucho menor.
 
