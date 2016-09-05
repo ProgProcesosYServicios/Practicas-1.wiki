@@ -38,4 +38,4 @@ Tiene sentido este resultado?
 
 4.-  Lanza de nuevo el programa limitando a un único núcleo la ejecución. Utiliza VisualVM para monitorizar las hebras y mira su estado. ¿Hay algo que te llame la atención?
 
-5.- Utiliza ps aux -L para ver el porcentaje de consumo de CPU de las hebras. ¿Sacas alguna conclusión?
+5.- Utiliza `ps aux -L `para ver el porcentaje de consumo de CPU de las hebras. ¿Sacas alguna conclusión?
