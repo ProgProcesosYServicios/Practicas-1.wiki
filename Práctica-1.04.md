@@ -55,4 +55,6 @@ Muchas, pero hay dos hebras al 100% con el campo Rl que están en ejecución.
 
 * Lanza VisualVM y monitoriza el programa. ¿Cuántas hebras ves? ¿Esta la hebra nueva? ¿En que estado están ella y main?
 
+11 hebras, si se llama Thread 0. Están las dos en Running.
+
 * Modifica el código y sustituye la llamada ```mh.start()``` por ```mh.run()```. Repite todas las pruebas anteriores. ¿Qué ocurre?
