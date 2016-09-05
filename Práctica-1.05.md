@@ -12,7 +12,7 @@ sys omo . 0208
 
 2.- Qué conclusión se puede sacar?
 
-Hay dos cpus, por eso el tiempo real ha sido la mitad.
+> Hay dos cpus, por eso el tiempo real ha sido la mitad._
 
 3.-  Podemos restringir el uso de procesadores (0 cores):
 
@@ -34,7 +34,7 @@ sys 0m0.608s
 
 Tiene sentido este resultado?
 
-Sí, ahora como solo utiliza un procesador, el tiempo real es igual al del usuario.
+> Sí, ahora como solo utiliza un procesador, el tiempo real es igual al del usuario._
 
 4.-  Lanza de nuevo el programa limitando a un único núcleo la ejecución. Utiliza VisualVM para monitorizar las hebras y mira su estado. ¿Hay algo que te llame la atención?
 
