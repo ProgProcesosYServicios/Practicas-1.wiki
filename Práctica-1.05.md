@@ -34,8 +34,10 @@ sys 0m0.608s
 
 Tiene sentido este resultado?
 
-> Sí, ahora como solo utiliza un procesador, el tiempo real es igual al del usuario._
+> Sí, ahora como solo utiliza un procesador, el tiempo real es igual al del usuario.
 
 4.-  Lanza de nuevo el programa limitando a un único núcleo la ejecución. Utiliza VisualVM para monitorizar las hebras y mira su estado. ¿Hay algo que te llame la atención?
+
+> Con ps -eO nlwp vemos que sigue habiendo 15 hebras, con ps aux -L vemos que hay dos hebras con el 50% del tiempo de utilización.  En VisualVM vemos las dos en estado Running. 
 
 5.- Utiliza `ps aux -L `para ver el porcentaje de consumo de CPU de las hebras. ¿Sacas alguna conclusión?
