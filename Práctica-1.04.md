@@ -48,21 +48,20 @@ java -cp . libro.azul.PrimeraHebra
 
 * Utiliza ``` ps -eo nlwp ``` para averiguar el número de hebras que tiene el proceso. Verás que hay una más de las que había en la práctica 1.3.
 
-21
+> 21
 
 * Utiliza ```ps aux -L``` o Process Explorer para ver el estado de las hebras. ¿Cuántas hay en ejecución?
 
-15, hay dos hebras al 100% con el campo Rl que están en ejecución.
+> 15, hay dos hebras al 100% con el campo Rl que están en ejecución.
 
 * Usa jstack para ver las hebras Java. ¿Qué nombre recibe la hebra asociada al objeto de la clase MiHebra? 
 
-Thread 0
+> Thread 0
 
 * Lanza VisualVM y monitoriza el programa. ¿Cuántas hebras ves? ¿Esta la hebra nueva? ¿En que estado están ella y main?
 
-11 hebras. Están las dos en Running.
+> 11 hebras. Están las dos en Running.
 
 * Modifica el código y sustituye la llamada ```mh.start()``` por ```mh.run()```. Repite todas las pruebas anteriores. ¿Qué ocurre?
 
-
-Ahora hay 14 hebras, en VisualVM solo aparece main esta vez.
+> Ahora hay 14 hebras, en VisualVM solo aparece main esta vez.
