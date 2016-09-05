@@ -4,13 +4,14 @@ Gracias a los nombres de las hebras (Java) podemos intuir que la JVM crea hebras
 jstack, habrás notado al menos las hebras JMX Connection y RMO TCP Connection que se crean para atender las consultas externas de auditoría y monitorización) así como G C Task Thread (recolector de basura) y Cn
 CompilerThread del compilador JIT.
 
-Había más hebras con nombres menos signiñcativos. Para saber si eran hebras internas de la JVM o hebras lanzadas por el propio Eclipse, vamos a hacer nuestro primer programa sencillo. Tendrá únicamente un bucle infinito)
+Había más hebras con nombres menos significativos. Para saber si eran hebras internas de la JVM o hebras lanzadas por el propio Eclipse, vamos a hacer nuestro primer programa sencillo. Tendrá únicamente un bucle infinito)
 de modo que estaremos seguros de que el programa tendrá una única hebra “de usuario” (escrito por el programador de Java).
 
-* Crea un proyecto nuevo en Eclipse y llámalo Bucle1nfinito. Crea una clase Bucle1nfinito con el siguiente código:
+* Crea un proyecto nuevo en Eclipse y llámalo _BucleInfinito_. Crea una clase `BucleInfinito` con el siguiente código:
+
 ```
 package libro.azul;
-public class Bucle1nfinito
+public class BucleInfinito
     public static void main(String [] args)
          while (true);
     }
