@@ -3,9 +3,9 @@
 La creación de una hebra lleva un coste asociado, en tiempo y en memoria. Con esta práctica, vamos a probar la agilidad de Java creando hebras cuando el número crece sustancialmente, para ver si existe algún límite en el número
 máximo de hebras que se pueden crear.
 
-Para eso) recuperaremos el programa de la práctica 1.4 y lo modificaremos para crear tantas hebras como se indique en el parámetro del programa. Si se indica 07 se crearán hebras indefinidamente.
+Para eso recuperaremos el programa de la [práctica 1.4](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.4) y lo modificaremos para crear tantas hebras como se indique en el parámetro del programa. Si se indica 0. se crearán hebras indefinidamente.
 
-1.- Crea un nuevo proyecto y llámalo SaturacionDeHebras. Crea una nueva clase con ese mismo nombre.
+1.- Crea un nuevo proyecto y llámalo **SaturacionDeHebras**. Crea una nueva clase con ese mismo nombre.
 
 2.- Escribe el código siguiente. Puedes comenzar con el código de la [práctica 1.4](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.4) y modificar el código del main.
 
@@ -76,4 +76,3 @@ int i = 0;
 La velocidad de creación de hebras puede parecer rápida, pero no lo es. Para comprobarlo, vemos el mismo programa en C.
 
 1.- Crea un fichero SaturacionNativa.c y añade el siguiente código:
-
