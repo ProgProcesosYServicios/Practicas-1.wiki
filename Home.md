@@ -1,5 +1,5 @@
 
-* [Práctica 1.1: Concurrencia en la JVM: Eclipse](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pratica-1.01)
+* [Práctica 1.1: Concurrencia en la JVM: Eclipse](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.01)
 
 * [Practica 1.2: Las hebras desde dentro de la JVM](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.02)
 
