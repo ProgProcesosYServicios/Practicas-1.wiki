@@ -23,14 +23,16 @@ java -cp . libro.azul.BucleInfinito
 ```
 * Usando ``` ps -eO nlwp ``` mira el número de hebras.
 
-* Comienza a monitorizar el programa desde VisualVM. Mira el número de hebras y comprueba que el número es mucho menor.
+* Comienza a monitorizar el programa desde VisualVM con `jvisualvm`. Mira el número de hebras y comprueba que el número es mucho menor.
 
-* Vuelve a mirar el número de hebras del sistema. Observa que ha crecido.
+* Vuelve a mirar el número de hebras del sistema con `ps aux -L`. Observa que ha crecido.
 
-* Como jConsole, VisualVM es intrusivo porque fuerza a la creación de hebras adicionales en el proceso J ava.
+* Como jConsole, VisualVM es intrusivo porque fuerza a la creación de hebras adicionales en el proceso Java.
 
 * Detén el programa (pulsando Ctrl-C). Lánzalo de nuevo y vuelve a comprobar el número de hebras usando ps.
 
-* Usa jstack para ver las hebras, y cuéntalas.
+* Usa jstack para ver las hebras, averigua el pid con `jps -l`, cuéntalas.
 
-* Dado que jst ack nos muestra la pila de llamadas, ¿encuentras la hebra que ejecuta nuestro bucle inñnito? ¿Cómo se llama? Todas las demás son hebras de gestión internas de la JVM.
+* Dado que jstack nos muestra la pila de llamadas, ¿encuentras la hebra que ejecuta nuestro bucle infiito? ¿Cómo se llama? Todas las demás son hebras de gestión internas de la JVM.
+
+Sí, main
