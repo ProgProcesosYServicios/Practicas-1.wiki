@@ -58,4 +58,5 @@ public class Yield {
 ```
 
 5.- Modifica la hebra para que llame a yield() cada vez que escribe el número. ¿Notas algún cambio en el comportamiento?
+
 6.- En el código anterior ¿ves algún problema?
