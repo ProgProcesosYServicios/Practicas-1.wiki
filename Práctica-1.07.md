@@ -65,7 +65,7 @@ int i = 0;
 } // SaturacionDeHebras
 ```
 
-3.- Lánzalo de manera reiterada incrementando el parámetro de uno en uno. Utiliza las ideas de la práctica 1.5 para averiguar el número de procesadores del sistema.
+3.- Lánzalo de manera reiterada incrementando el parámetro de uno en uno. Utiliza las ideas de la [práctica 1.5](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.05) para averiguar el número de procesadores del sistema.
 
 4.- Lánzalo sin parámetros (o con un 0). ¿Crece deprisa el número de hebras? ¿Hay algún límite?
 
@@ -75,4 +75,39 @@ int i = 0;
 
 La velocidad de creación de hebras puede parecer rápida, pero no lo es. Para comprobarlo, vemos el mismo programa en C.
 
-1.- Crea un fichero SaturacionNativa.c y añade el siguiente código:
+1.- Crea un fichero `SaturacionNativa.c` y añade el siguiente código:
+
+```
+#include <pthread.h>
+#include <stdio.h>
+#include <stdlib.h>
+
+void *Hebra (void *argumento) {
+
+	while(1);
+
+	return NULL;
+}
+
+int main (void) {
+	
+	int i=0;
+	pthread_t thread;
+
+	while(1){
+
+		printf("Creando hebra %d\n",i);
+		pthread_create(&thread, NULL, Hebra, NULL);
+		++i;
+	}
+
+}
+
+```
+
+1.- Compila el programa:
+``
+   gcc SaturacionNativa.c -lpthread -o SaturacionNativa
+
+``
+2.- Ejecútalo, y comprueba la diferente velocidad en la creación de las hebras
