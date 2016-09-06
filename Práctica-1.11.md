@@ -9,7 +9,7 @@ En todas las prácticas anteriores hemos puesto siempre en el main un bucle infi
 3.- Ejecuta la aplicación. ¿Qué ocurre?
 
 La máquina virtual no termina hasta que todas sus hebras hayan terminado. Por tanto, si todo el procesamiento se hace en hebras, el bucle infinito en el `main` para “no terminar el programa” no es necesario (además de consumir recursos inútilmente). Si quisiéramos hacer una hebra “de servicio” que actúe como un “demonio”
-y que no queramos que evite el cierre de la aplicación) podemos utilizar el método `setDaemon()`. VisualVM nos muestra cuantas de las hebras lanzadas son demonios.
+y que no queramos que evite el cierre de la aplicación, podemos utilizar el método `setDaemon()`. VisualVM nos muestra cuantas de las hebras lanzadas son demonios.
 
 1.- Haz una copia del proyecto anterior.
 
