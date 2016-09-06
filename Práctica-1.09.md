@@ -61,7 +61,11 @@ Por comodidad, en lugar de capturar la excepción Interrupted Exception al llama
 
 4.- Lanza el programa y mira que ocurre. ¿Qué conclusión sacas?
 
+> Solo se puede ejecutar una vez el método start() de un hilo
+
 5.- Modifica el programa principal para que en lugar de llamar a `mh.start()` la segunda vez, llame a `mh.run()`. ¿Tiene sentido?
+
+> Sí, el hilo sigue activo, y de esta forma llamámos al método run
 
 Cuando el programa principal intenta relanzar la hebra por segunda vez,recibe una excepción `IllegalThreadStateException`. Esto nos dice que una hebra que ya ha terminado (o que esta en marcha) no puede ser relanzada otra vez. El método start fallará con esa excepción si se intenta.
 Esto significa que, además de los estados RUNNABLE) y TIMED_WAITING que ya conocemos, debe haber otros para los objetos Thread (no para “las hebras”) que nos indique si se ha lanzado anteriormente o no.
