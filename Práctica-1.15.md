@@ -79,6 +79,8 @@ public class SuspendResume {
 
 2.- Comprueba el resultado. ¿Es el esperado?
 
+> Al principio parece que funciona, pero al rato se produce un deadlock
+
 3.- Utiliza `jps` y `jstack` para ver el estado de la hebra suspendida.
 
 4.- Ves algún problema en este programa?
