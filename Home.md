@@ -32,4 +32,4 @@
 
 * [Práctica 1.16: Deteniendo hebras: stop y destroy](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.16)
 
-* []()
+* [Práctica 1.17: Ejecución de hebras con objetos Runnable](Práctica 1.17: Ejecución de hebras con objetos Runnable)
