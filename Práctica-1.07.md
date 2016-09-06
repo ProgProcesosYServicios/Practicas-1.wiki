@@ -106,8 +106,7 @@ int main (void) {
 ```
 
 1.- Compila el programa:
-``
-   gcc SaturacionNativa.c -lpthread -o SaturacionNativa
 
-``
+`` gcc SaturacionNativa.c -lpthread -o SaturacionNativa``
+
 2.- Ejecútalo, y comprueba la diferente velocidad en la creación de las hebras
