@@ -19,3 +19,5 @@
 * [Práctica 1.9: Relanzando una hebra. Thread.State](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.09)
 
 * [Práctica 1.10: Esperando a una hebra: join](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.10)
+
+Práctica 1.11: Finalización de un programa con múltiples hebras: demonios
