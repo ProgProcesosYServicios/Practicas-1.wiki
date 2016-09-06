@@ -57,7 +57,11 @@ public class Sleep {
 
 3.- Usa `ps aux -L` para ver el estado de las hebras. ¿Eres capaz de identificar la nueva hebra que alterna entre sleep y la espera activa?
 
+
+
 4.- Usa _VisualVM_ para ver el estado de la hebra desde el punto de vista de la JVM. ¿Cambia de estado?
+
+> Sí, alterna entre sleep y running
 
 5.- Usa _jstack_ para hacer lo mismo.
 
