@@ -6,6 +6,8 @@ _andar y comer chicle es paralelismo._ Una dudosa definición
 **RESUMEN**: En este página analizaremos el soporte que proporciona Java para la creación y manejo de hebras.
 
 
+***
+
 
 * [Práctica 1.1: Concurrencia en la JVM: Eclipse](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.01)
 
