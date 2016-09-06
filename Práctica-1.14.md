@@ -3,7 +3,7 @@
 En las primeras máquinas virtuales de Java, que usaban hebras verdes sin expropiación, era necesario utilizar _multitarea cooperativa_, devolviendo el control a la máquina virtual de vez en cuando si una hebra realizaba cálculos
 durante un largo periodo de tiempo. Para eso se usa el método `yield()`.
 Hoy su uso es muy poco habitual, dado que actualmente las máquinas virtuales usan hebras nativas. En cualquier caso, el método sigue estando disponible como “consejo” al planiñcador de que la hebra actual está dis-
-puesta a ceder la CPU a otra. El planiñcador puede ignorar completamente la sugerencia.
+puesta a ceder la CPU a otra. El planificador puede ignorar completamente la sugerencia.
 Vamos a probarlo.
 
 1.- Crea un nuevo proyecto y llámalo `Yield`. Crea una clase con ese mismo nombre.
