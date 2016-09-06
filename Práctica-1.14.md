@@ -59,4 +59,8 @@ public class Yield {
 
 5.- Modifica la hebra para que llame a yield() cada vez que escribe el número. ¿Notas algún cambio en el comportamiento?
 
+> Cuando utilizan un único procesador, se alternan, pero si no tienen que compartirlo, se imprime igual.
+
 6.- En el código anterior ¿ves algún problema?
+
+> cuando una hebra ejecute System.out.print("\t"); puede que la segunda ejecute su System.out.println(i);
