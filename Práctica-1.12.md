@@ -105,3 +105,5 @@ public class HebrasYExcepciones
 4.- Ejecuta el programa y observa lo que ocurre.
 
 5.- ¿Eres capaz de averiguar _qué hebra_ ejecuta el manejador?
+
+> Con Thread.currentThread().getId(), es la hebra que produce la excepción la que lo ejecuta.
