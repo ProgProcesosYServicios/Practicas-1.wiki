@@ -20,4 +20,16 @@
 
 * [Práctica 1.10: Esperando a una hebra: join](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.10)
 
-Práctica 1.11: Finalización de un programa con múltiples hebras: demonios
+* [Práctica 1.11: Finalización de un programa con múltiples hebras: demonios](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.11)
+
+* [Práctica 1.12: Finalización de una hebra por excepción no controlada](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.12)
+
+* [Práctica 1.13: Prioridades de las hebra](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.13)
+
+* [Práctica 1.14: Cediendo el procesador: yield](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.14)
+
+* [Practica 1.15: Suspendiendo y relanzando hebras: suspend y resume](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.15)
+
+* [Práctica 1.16: Deteniendo hebras: stop y destroy](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.16)
+
+* []()
