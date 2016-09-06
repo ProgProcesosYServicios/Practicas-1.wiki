@@ -16,7 +16,7 @@ Utilizando cualquiera de ellos) repetiríamos el sleep si se detecta que la hebr
 do
 
 Thread . sleep (3000);
-while (mh.get8tate() != Thread. State.TERlX/[INATED);
+while (mh.get8tate() != Thread. State.TERMINATED);
 ```
 
 1.- Haz una copia del proyecto de la [práctica 1.9](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.9), encierra el sleep en un bucle como el anterior y ejecútalo de nuevo.
