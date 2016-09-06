@@ -4,7 +4,7 @@ En todas las prácticas anteriores hemos puesto siempre en el main un bucle infi
 
 1.- Haz una copia del proyecto de la [práctica 1.4](https://github.com/ProgProcesosYServicios/Practicas-1/wiki/Pr%C3%A1ctica-1.4).
 
-2.- Modifica el main()) quitando el bucle infinito que pusimos después de crear y lanzar la hebra.
+2.- Modifica el `main()`) quitando el bucle infinito que pusimos después de crear y lanzar la hebra.
 
 3.- Ejecuta la aplicación. ¿Qué ocurre?
 
@@ -18,4 +18,4 @@ y que no queramos que evite el cierre de la aplicación) podemos utilizar el mé
 3.- Ejecuta el programa y observa el resultado.
 
 El método `setDaemon()` no puede invocarse una vez que la hebra ha sido lanzada. Se dispone además de `isDaemon() `para saber si una hebra es un demonio o una hebra de usuario normal.
-Ten encuenta que aquí la idea de "demonio" es en relación _a la aplicación_ en Java.Sirve para marcar hebras _de servicio_ para la aplicación, que no son importantes para el usuario y deben ser eliminadas cuando el resto terminen. Si se quiere realizar una aplicación ej Java que sea un demonio del sistema (por ejemplo un servidor) entonces _no_ etiquetaremos sus hebras como demonios, porque el programa terminaría.
+Ten en cuenta que aquí la idea de "demonio" es en relación _a la aplicación_ en Java. Sirve para marcar hebras _de servicio_ para la aplicación, que no son importantes para el usuario y deben ser eliminadas cuando el resto terminen. Si se quiere realizar una aplicación en Java que sea un demonio del sistema (por ejemplo un servidor) entonces _no_ etiquetaremos sus hebras como demonios, porque el programa terminaría.
