@@ -1,7 +1,7 @@
 # Práctica 1.10: Esperando a una hebra: join
 
-En la práctica anterior hemos confiado que, tras esperar tres segundos en el programa principal, la hebra secundaria hubiera terminado. _Esto es muy mala idea_. La p_rogramación concurrente _no debe asumir un orden temporal
-de ejecución entre las hebras. Si el sistema hubiera estado muy ocupado, la hebra secundaria podría haber recibido el procesador _después_ de que lo hiciera la hebra principal, incluso a pesar de los dos segundos de diferenciaen la espera. Es por esto por lo que la programación concurrente es compleja;debe hacerse de manera `pesimista`, y utilizar métodos de sincronización que garanticen el orden de ejecución en los puntos en los que el programa necesite
+En la práctica anterior hemos confiado que, tras esperar tres segundos en el programa principal, la hebra secundaria hubiera terminado. _Esto es muy mala idea_. La programación concurrente _no debe asumir un orden temporal
+de ejecución entre las hebras. Si el sistema hubiera estado muy ocupado, la hebra secundaria podría haber recibido el procesador _después_ de que lo hiciera la hebra principal, incluso a pesar de los dos segundos de diferencia en la espera. Es por esto por lo que la programación concurrente es compleja;debe hacerse de manera `pesimista`, y utilizar métodos de sincronización que garanticen el orden de ejecución en los puntos en los que el programa necesite
 alguno específico.
 
 Para programar correctamente la práctica anterior, no podemos asumir que tras el `sleep` de tres segundos del `main` la hebra haya terminado. Para asegurarnos, podemos utilizar alguno de los dos siguientes métodos de la clase `Thread`:
