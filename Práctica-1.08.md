@@ -6,21 +6,16 @@ La clase **Thread** tiene algunos _métodos estáticos_. Uno de los más usados 
 
 * `void sleep(long milís, long nanos):` recibe el número de milisegundos y nanosegundos que la hebra actual estará suspendida.
 
-La precisión conseguida dependerá de la precisión y exactitud del planiñcador subyacente) por lo que en general la segunda Opción no se utiliza. Ambas pueden generar la excepción InterruptedException de la que hablaremos en una práctica posterior. Por el momento) tendremos que capturar la excepción, pero la ignoraremos.
+La precisión conseguida dependerá de la precisión y exactitud del planificador subyacente) por lo que en general la segunda Opción no se utiliza. Ambas pueden generar la excepción `InterruptedException` de la que hablaremos en una práctica posterior. Por el momento) tendremos que capturar la excepción, pero la ignoraremos.
 
-1.-Crea un nuevo proyecto y llámalo Sleep. Crea una clase nueva con el mismo nombre.
+1.- Crea un nuevo proyecto y llámalo `Sleep`. Crea una clase nueva con el mismo nombre.
 
-2.-Crea una clase no pública que herede de Thread y que alterne un sleep de un segundo y espera activa en un bucle. En el main) crea una de esas hebras y lánzala:
+2.- Crea una clase no pública que herede de `Thread` y que alterne un `sleep` de un segundo y espera activa en un bucle. En el `main`, crea una de esas hebras y lánzala:
 
 ```
 class MiHebra extends Thread {
 
-	/**
-	 * Código principal de la hebra. Se lanzará en un hilo de
-	 * ejecución diferente cuando se llame al método start() del
-	 * objeto. Se alterna entre un sleep y un bucle que "cuenta"
-	 * (espera activa).
-	 */
+
 	public void run() {
 
 		long i;
@@ -66,6 +61,5 @@ public class Sleep {
 
 5.- Usa _jstack_ para hacer lo mismo.
 
-Habrás comprobado que cuando se llama a sleep, la hebra es suspendida a nivel del sistema Operativo, pero también cambia de estado a nivel de la JVM, algo que no ocurría al leer de teclado. En este caso, la J VM está z'n-
-teresada en saber que la hebra está “durmiendo”, por lo que cambia su estado internamente antes de pedir al sistema operativo que la suspenda. La gestión del sleep la realiza por tanto la JVM directamente. Esto tiene relación con
-la excepción InterruptedException que analizaremos más adelante.
+Habrás comprobado que cuando se llama a `sleep`, la hebra es suspendida a nivel del sistema Operativo, pero también cambia de estado a nivel de la JVM, algo que no ocurría al leer de teclado. En este caso, la JVM _está interesada_ en saber que la hebra está “durmiendo”, por lo que cambia su estado internamente antes de pedir al sistema operativo que la suspenda. La gestión del `sleep` la realiza por tanto la JVM directamente. Esto tiene relación con
+la excepción `InterruptedException` que analizaremos más adelante.
