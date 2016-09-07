@@ -91,7 +91,7 @@ InputStream is = proc.getInputStream();
 
 3.- Ejecuta ahora `javac` (sin más opciones). ¿Qué ocurre? ¿Cómo lo solucionarías?
 
-> Resultado de javac: 2
+> Resultado de javac: 2, está devolviendo del flujo de salida estándar y de error, por lo que tendríamos que leer de dos flujos a la vez, para ello crearemos dos hilos.
 
 Dado que tenemos que leer simultáneamente de la salida estándar y de error, `necesitamos hebras`:
 
